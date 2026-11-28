@@ -58,7 +58,7 @@
 
 <header>
   <h1>Privacy Policy</h1>
-  <p class="updated">OffMyMind · Last updated 9 November 2026</p>
+  <p class="updated">OffMyMind · Last updated 27 November 2026</p>
 </header>
 
 <div class="lede">
@@ -75,9 +75,19 @@ on your device:</p>
   <li>the trackers under them, with their renewal dates, cycles and reminder lead times</li>
   <li>the country you attach to a tracker</li>
   <li>the history of when you renewed each tracker</li>
-  <li>a copy of each backup you export, in the app's cache, which Android may clear</li>
+  <li>copies of documents you add to a tracker — photos and PDFs — each kept
+  as an encrypted file, with its kind, name, size, page count and the day you
+  added it. The key that opens them is kept in the app's private storage,
+  itself encrypted by Android's key store, and never leaves your phone</li>
+  <li>the last backup you exported, in the app's cache, with any documents in it
+  readable, until the app's next launch or your next export</li>
+  <li>a photo you were taking when Android closed the app, as your camera app
+  saved it, until the app's next launch</li>
   <li>your settings: language, theme, default country, reminder time and repeat</li>
   <li>reminders you put off from a notification, until their date moves</li>
+  <li>for a tracker you saved after its usual first reminder had already gone by,
+  the day its first reminder goes out instead, or that none could reach it in
+  time, until its date or lead time changes</li>
   <li>about the full version: the last day Google Play confirmed it, which unlock
   that was (the subscription or the lifetime one), the latest day the app was
   opened, and the day its 30 free days started</li>
@@ -86,8 +96,11 @@ on your device:</p>
   <li>markers the app keeps for itself: whether you have swiped a card open
   yet, which retires a hint; which subject you added last, for the suggestion
   of what else to track on it; whether it closed while you were picking a
-  backup file; whether you have seen its introduction; and the day it offered
-  Google Play's rating window, which it does at most once</li>
+  backup file or a document; whether you have seen its introduction; and the
+  day it offered Google Play's rating window, which it does at most once</li>
+  <li>your document settings: whether opening a document asks for your
+  fingerprint, face or screen lock, and whether screenshots of documents are
+  blocked</li>
 </ul>
 <p>Android keeps this storage private to the app. It is removed when you delete
 the app.</p>
@@ -103,6 +116,11 @@ from there is your choice — your own drive, your own mail, another phone. It
 never passes through us. Once you have sent it somewhere, that file is covered by
 whatever service you sent it to, not by this policy. Restoring reads a file you
 pick, and nothing else.</p>
+<p>A backup carries copies of your documents too, readable by anyone who has the
+file, since the key that encrypts them on your phone never leaves it. So when
+there are documents to include, the app asks for the same unlock as opening one,
+and, before the file is shared, warns you that anyone who has it can see them.
+Restoring encrypts them again on the phone you restore to.</p>
 
 <p><strong>The full version.</strong> Every install has the full version free for 30
 days, with nothing to buy and no card. After that the free version holds one
@@ -148,9 +166,12 @@ lock screen. Your phone's notification settings control that.</p>
   <tr><th>Internet</th><td>Used to reach Google Play for the purchase, described above.</td></tr>
   <tr><th>View network connections</th><td>Used by Google Play's billing library to tell whether Play can be reached before it asks.</td></tr>
   <tr><th>Google Play billing</th><td>Lets the full version be bought and restored through Google Play.</td></tr>
+  <tr><th>Use biometric hardware and fingerprint hardware</th><td>To ask for your fingerprint, face or screen lock (PIN, pattern or password) before a document opens, before a backup includes your documents, and before you turn this request off in Settings. Android does the check on your phone; the app is told only whether it passed, and never sees any of them.</td></tr>
 </table>
 <p>The app asks for no access to your contacts, location, camera, microphone,
-photos, files or accounts.</p>
+photos, files or accounts. To add a document, it opens your phone's own camera
+app, or Android's photo or file picker, for the one photo or file you choose;
+none of these gives it access to your camera, your photos or your files.</p>
 
 <h2>Children</h2>
 <p>OffMyMind is not directed at children and collects nothing from anyone.</p>
